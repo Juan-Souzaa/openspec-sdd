@@ -1,0 +1,20 @@
+schema: spec-driven
+
+context: |
+  Stack: Expo SDK, React Native, TypeScript
+  Template: blank-typescript (sem Expo Router)
+  Navegação: @react-navigation/native-stack (2 telas)
+  Persistência: @react-native-async-storage/async-storage
+  UI: StyleSheet nativo, sem biblioteca de UI externa
+  Escopo: protótipo acadêmico, 1–2 telas, offline-first
+  Idioma da UI: português (pt-BR)
+
+rules:
+  proposal:
+    - Definir escopo in/out explicitamente
+  specs:
+    - Usar formato Given/When/Then nos cenários
+  design:
+    - Usar Native Stack, nunca Expo Router
+  tasks:
+    - Tarefas atômicas e verificáveis
